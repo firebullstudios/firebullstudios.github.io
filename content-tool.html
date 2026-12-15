@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content tool - Firebull Studios</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #222; }
+  h1, h2 { line-height: 1.2; }
+</style>
+</head>
+<body>
+<h1>Firebull Studios content tool</h1>
+<p>Firebull Studios makes <strong>Chess Boxing Arcade</strong>, a pixel-art game that mixes chess and boxing. This page describes the desktop tool we use to share short clips of the game on TikTok.</p>
+
+<h2>What it does</h2>
+<ol>
+  <li>The game records its own matches and cuts them into short vertical clips.</li>
+  <li>A person at Firebull Studios reviews each clip and approves it.</li>
+  <li>The tool signs in to the Firebull Studios TikTok account (TikTok Login Kit, <code>user.info.basic</code>) and shows which account is connected.</li>
+  <li>The tool uploads each approved clip to that account's TikTok inbox as a draft (Content Posting API, <code>video.upload</code>).</li>
+  <li>A person opens the draft in TikTok, adds a caption and a sound, picks the privacy setting and posts it.</li>
+</ol>
+
+<h2>What it does not do</h2>
+<p>It never posts by itself, never touches any other TikTok account, and stores no information about other people. It is for Firebull Studios' own account only.</p>
+
+<p>See the <a href="content-tool-privacy.html">Privacy Policy</a> and the <a href="content-tool-terms.html">Terms of Service</a>.</p>
+<script src="js/nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
